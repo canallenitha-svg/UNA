@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ONG UNA — Uma Nova Atitude</title>
+  <meta name="description" content="ONG UNA — Transformando vidas no Jardim Mimás, São Paulo, desde 2020." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Cabeçalho -->
+  <header id="site-header">
+    <div class="header-inner">
+      <a href="#inicio" class="logo-btn" onclick="smoothGo(event,'inicio')">
+        <img src="imagens/logo.png" alt="UNA — Uma Nova Atitude" />
+      </a>
+
+      <nav class="desktop-nav" aria-label="Principal">
+        <a href="#inicio"   onclick="smoothGo(event,'inicio')">Início</a>
+        <a href="#sobre"    onclick="smoothGo(event,'sobre')">Sobre</a>
+        <a href="#projetos" onclick="smoothGo(event,'projetos')">Projetos</a>
+        <a href="#galeria"  onclick="smoothGo(event,'galeria')">Galeria</a>
+        <a href="#local"    onclick="smoothGo(event,'local')">Onde estamos</a>
+        <a href="#contato"  onclick="smoothGo(event,'contato')">Contato</a>
+      </nav>
+
+      <a href="https://wa.me/5511997977643" target="_blank" rel="noreferrer" class="btn-apoiar">Apoiar</a>
+
+      <button class="hamburger-btn" aria-label="Menu" id="hamburger-btn" onclick="toggleMenu()">
+        <span class="bar-1"></span>
+        <span class="bar-2"></span>
+        <span class="bar-3"></span>
+      </button>
+    </div>
+
+    <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile">
+      <a href="#inicio"   onclick="smoothGo(event,'inicio')">Início</a>
+      <a href="#sobre"    onclick="smoothGo(event,'sobre')">Sobre</a>
+      <a href="#projetos" onclick="smoothGo(event,'projetos')">Projetos</a>
+      <a href="#galeria"  onclick="smoothGo(event,'galeria')">Galeria</a>
+      <a href="#local"    onclick="smoothGo(event,'local')">Onde estamos</a>
+      <a href="#contato"  onclick="smoothGo(event,'contato')">Contato</a>
+    </nav>
+  </header>
+
+  <!-- 1. Banner -->
+  <section id="inicio">
+    <img
+      class="hero-bg"
+      src="imagens/logo.png"
+      alt="UNA — Uma Nova Atitude"
+    />
+    <div class="hero-content">
+      <div class="hero-eyebrow">
+        <span class="pink-label">ONG UNA</span>
+        <span>Jardim Mimás · São Paulo</span>
+      </div>
+      <h1 class="hero-title">
+        Uma<br />
+        <span class="text-gradient">Nova</span><br />
+        Atitude
+      </h1>
+      <div class="hero-bottom">
+        <p>
+          Transformando vidas desde 2020. Educação, cidadania e
+          solidariedade no coração do Jardim Mimás — todos os dias.
+        </p>
+        <div class="hero-actions">
+          <a href="#projetos" onclick="smoothGo(event,'projetos')" class="btn btn-pink">Nossos projetos</a>
+          <a href="#sobre"    onclick="smoothGo(event,'sobre')"    class="btn btn-outline">Sobre a UNA</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Sobre -->
+  <section id="sobre">
+    <div class="section-label-row">
+      <div class="line"></div>
+      <span class="label" style="color:var(--teal)">Sobre a UNA</span>
+      <div class="line-short"></div>
+    </div>
+
+    <div class="sobre-grid">
+      <h2 class="sobre-title">
+        Uma história que<br />
+        <span class="text-gradient">começou na quebrada</span>
+      </h2>
+      <div class="sobre-body">
+        <p>
+          A UNA surgiu em <strong>2020</strong> a partir da vontade de moradores do Jardim Mimás de
+          mudar a própria realidade. O que começou como pequenas ações de doação virou uma rede
+          organizada de projetos sociais.
+        </p>
+        <p>
+          Nosso objetivo é <strong>promover cidadania e autonomia</strong> por meio da educação,
+          do acesso a direitos básicos e da cultura — fortalecendo os laços da comunidade.
+        </p>
+        <p>
+          Atendemos <strong>crianças, jovens, adultos e famílias em situação de vulnerabilidade</strong>
+          do bairro e região.
+        </p>
+      </div>
+    </div>
+
+    <div class="stats-grid">
+      <div>
+        <div class="accent-num stat-num" style="color:#d63b74">2020</div>
+        <div class="stat-label">Fundação</div>
+      </div>
+      <div>
+        <div class="accent-num stat-num" style="color:#1a9e8c">+8</div>
+        <div class="stat-label">Projetos ativos</div>
+      </div>
+      <div>
+        <div class="accent-num stat-num" style="color:#c97d12">1.4k+</div>
+        <div class="stat-label">Pessoas na rede</div>
+      </div>
+      <div>
+        <div class="accent-num stat-num" style="color:#7c4fc4">Mimás</div>
+        <div class="stat-label">Nosso território</div>
+      </div>
+    </div>
+
+    <div class="mission-block">
+      <div class="mission-label">Nossa missão</div>
+      <p>
+        Despertar em cada pessoa uma nova atitude diante da vida —
+        com dignidade, oportunidade e pertencimento.
+      </p>
+    </div>
+  </section>
+
+  <!-- 3. Projetos -->
+  <section id="projetos">
+    <div class="container">
+      <div class="projetos-header">
+        <div>
+          <div class="label" style="color:var(--pink)">Nossos projetos</div>
+          <h2 class="projetos-title">O que fazemos<br /><span class="text-gradient">todos os dias</span></h2>
+        </div>
+      </div>
+
+      <div id="projetos-list">
+
+        <div class="projeto-item" data-num="01">
+          <div class="projeto-row">
+            <div class="projeto-num accent-num" style="color:#d63b74">01</div>
+            <div class="projeto-nome">MOVA</div>
+            <button class="projeto-toggle" aria-label="Ver descrição" onclick="toggleProjeto(this)">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+          <div class="projeto-desc">Movimento de Alfabetização de jovens e adultos da comunidade — educação como ato de resistência.</div>
+        </div>
+
+        <div class="projeto-item" data-num="02">
+          <div class="projeto-row">
+            <div class="projeto-num accent-num" style="color:#1a9e8c">02</div>
+            <div class="projeto-nome">Regularização de Documentos</div>
+            <button class="projeto-toggle" aria-label="Ver descrição" onclick="toggleProjeto(this)">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+          <div class="projeto-desc">Apoio na emissão de título de eleitor, 2ª via de RG e carteira de trabalho digital.</div>
+        </div>
+
+        <div class="projeto-item" data-num="03">
+          <div class="projeto-row">
+            <div class="projeto-num accent-num" style="color:#7c4fc4">03</div>
+            <div class="projeto-nome">Cineminha Ambiental</div>
+            <button class="projeto-toggle" aria-label="Ver descrição" onclick="toggleProjeto(this)">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+          <div class="projeto-desc">Sessões de cinema com debate sobre meio ambiente e cidadania no território.</div>
+        </div>
+
+        <div class="projeto-item" data-num="04">
+          <div class="projeto-row">
+            <div class="projeto-num accent-num" style="color:#c97d12">04</div>
+            <div class="projeto-nome">Cuidar é Coletivo</div>
+            <button class="projeto-toggle" aria-label="Ver descrição" onclick="toggleProjeto(this)">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+          <div class="projeto-desc">Rede de acolhimento e cuidado entre moradores — porque ninguém se cura sozinho.</div>
+        </div>
+
+        <div class="projeto-item" data-num="05">
+          <div class="projeto-row">
+            <div class="projeto-num accent-num" style="color:#d63b74">05</div>
+            <div class="projeto-nome">Projeto de Visão</div>
+            <button class="projeto-toggle" aria-label="Ver descrição" onclick="toggleProjeto(this)">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+          <div class="projeto-desc">Consultas e doação de óculos para quem precisa enxergar o mundo com mais clareza.</div>
+        </div>
+
+        <div class="projeto-item" data-num="06">
+          <div class="projeto-row">
+            <div class="projeto-num accent-num" style="color:#1a9e8c">06</div>
+            <div class="projeto-nome">Banco de Alimentos</div>
+            <button class="projeto-toggle" aria-label="Ver descrição" onclick="toggleProjeto(this)">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+          <div class="projeto-desc">Arrecadação e distribuição de cestas básicas para famílias em situação de vulnerabilidade.</div>
+        </div>
+
+        <div class="projeto-item" data-num="07">
+          <div class="projeto-row">
+            <div class="projeto-num accent-num" style="color:#7c4fc4">07</div>
+            <div class="projeto-nome">Bazar Solidário</div>
+            <button class="projeto-toggle" aria-label="Ver descrição" onclick="toggleProjeto(this)">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+          <div class="projeto-desc">Roupas e utilidades a preços simbólicos, com renda revertida integralmente aos projetos.</div>
+        </div>
+
+        <div class="projeto-item" data-num="08">
+          <div class="projeto-row">
+            <div class="projeto-num accent-num" style="color:#c97d12">08</div>
+            <div class="projeto-nome">Ações de Solidariedade</div>
+            <button class="projeto-toggle" aria-label="Ver descrição" onclick="toggleProjeto(this)">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                <path d="M3 6l5 5 5-5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+          </div>
+          <div class="projeto-desc">Campanhas sazonais de agasalho, brinquedos e itens de higiene para toda a comunidade.</div>
+        </div>
+
+      </div>
+      <div class="projetos-end"></div>
+    </div>
+  </section>
+
+  <!-- 4. Galeria -->
+  <section id="galeria">
+    <div class="container">
+      <div class="galeria-header">
+        <div class="label" style="color:var(--teal)">Galeria</div>
+        <h2 class="galeria-title">A UNA em <span class="text-gradient">movimento</span></h2>
+      </div>
+
+      <div class="galeria-track" id="galeria-track">
+
+        <figure class="galeria-card active" data-index="0" onclick="galeriaClick(0)">
+          <img class="img-cima" src="imagens/galeria/voluntarios.jpeg" alt="Voluntários da UNA" loading="lazy" />
+          <figcaption class="galeria-caption"><span>Voluntários</span></figcaption>
+          <div class="galeria-active-bar"></div>
+        </figure>
+
+        <figure class="galeria-card" data-index="1" onclick="galeriaClick(1)">
+          <img src="imagens/galeria/doacoes-de-alimentos.jpeg" alt="Doações de alimentos" loading="lazy" />
+          <figcaption class="galeria-caption"><span>Ações sociais</span></figcaption>
+          <div class="galeria-active-bar"></div>
+        </figure>
+
+        <figure class="galeria-card" data-index="2" onclick="galeriaClick(2)">
+          <img src="imagens/galeria/alfabetizacao.png" alt="Alfabetização de adultos" loading="lazy" />
+          <figcaption class="galeria-caption"><span>Alfabetização de adultos</span></figcaption>
+          <div class="galeria-active-bar"></div>
+        </figure>
+
+        <figure class="galeria-card" data-index="3" onclick="galeriaClick(3)">
+          <img class="foto-fundo" src="imagens/galeria/bazar.png" alt="" aria-hidden="true" loading="lazy" />
+          <img class="foto-inteira" src="imagens/galeria/bazar.png" alt="Bazar da UNA" loading="lazy" />
+          <figcaption class="galeria-caption"><span>Bazar da UNA</span></figcaption>
+          <div class="galeria-active-bar"></div>
+        </figure>
+
+        <figure class="galeria-card" data-index="4" onclick="galeriaClick(4)">
+          <img class="foto-fundo" src="imagens/galeria/escadaria.png" alt="" aria-hidden="true" loading="lazy" />
+          <img class="foto-inteira" src="imagens/galeria/escadaria.png" alt="Escadaria do Mimás" loading="lazy" />
+          <figcaption class="galeria-caption"><span>Escadaria do Mimás</span></figcaption>
+          <div class="galeria-active-bar"></div>
+        </figure>
+
+        <figure class="galeria-card" data-index="5" onclick="galeriaClick(5)">
+          <img src="imagens/galeria/aula-de-luta.png" alt="Aula de luta da UNA" loading="lazy" />
+          <figcaption class="galeria-caption"><span>Aula de luta</span></figcaption>
+          <div class="galeria-active-bar"></div>
+        </figure>
+
+        <figure class="galeria-card" data-index="6" onclick="galeriaClick(6)">
+          <img class="foto-fundo" src="imagens/galeria/dia-das-criancas.png" alt="" aria-hidden="true" loading="lazy" />
+          <img class="foto-inteira" src="imagens/galeria/dia-das-criancas.png" alt="Dia das Crianças" loading="lazy" />
+          <figcaption class="galeria-caption"><span>Dia das Crianças</span></figcaption>
+          <div class="galeria-active-bar"></div>
+        </figure>
+
+        <figure class="galeria-card" data-index="7" onclick="galeriaClick(7)">
+          <img class="img-baixo" src="imagens/galeria/sacolas.jpeg" alt="Sacolas" loading="lazy" />
+          <figcaption class="galeria-caption"><span>Apoio à comunidade</span></figcaption>
+          <div class="galeria-active-bar"></div>
+        </figure>
+
+      </div>
+
+      <div class="galeria-controls">
+        <div class="galeria-dots" id="galeria-dots">
+          <button class="galeria-dot active" onclick="galeriaClick(0)" aria-label="Imagem 1"></button>
+          <button class="galeria-dot"        onclick="galeriaClick(1)" aria-label="Imagem 2"></button>
+          <button class="galeria-dot"        onclick="galeriaClick(2)" aria-label="Imagem 3"></button>
+          <button class="galeria-dot"        onclick="galeriaClick(3)" aria-label="Imagem 4"></button>
+          <button class="galeria-dot"        onclick="galeriaClick(4)" aria-label="Imagem 5"></button>
+          <button class="galeria-dot"        onclick="galeriaClick(5)" aria-label="Imagem 6"></button>
+          <button class="galeria-dot"        onclick="galeriaClick(6)" aria-label="Imagem 7"></button>
+          <button class="galeria-dot"        onclick="galeriaClick(7)" aria-label="Imagem 8"></button>
+        </div>
+        <div class="galeria-arrows">
+          <button class="galeria-arrow" onclick="galeriaScroll(-1)">← Ant</button>
+          <button class="galeria-arrow" onclick="galeriaScroll(1)">Próx →</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Onde estamos -->
+  <section id="local">
+    <div class="container">
+      <div class="local-grid">
+        <div>
+          <div class="label" style="color:var(--blue)">Localização</div>
+          <h2 class="local-title">Onde<br />estamos</h2>
+          <div class="info-rows">
+            <div class="info-row">
+              <div class="info-row-label" style="color:#d63b74">Endereço</div>
+              <div class="info-row-value">Rua Mongólia, 16 · Jd. Mimás — São Paulo / SP</div>
+            </div>
+            <div class="info-row">
+              <div class="info-row-label" style="color:#c97d12">Atendimento</div>
+              <div class="info-row-value">Segunda a sexta · 9h às 17h</div>
+            </div>
+            <div class="info-row">
+              <div class="info-row-label" style="color:#1a9e8c">Como chegar</div>
+              <div class="info-row-value">Transporte público ou automóvel. Rota disponível no Google Maps.</div>
+            </div>
+          </div>
+          <a
+            href="https://www.google.com/maps/search/?api=1&query=Rua+Mongólia+16+Jardim+Mimás+São+Paulo"
+            target="_blank"
+            rel="noreferrer"
+            class="btn-maps"
+          >
+            Abrir no Google Maps ↗
+          </a>
+        </div>
+
+        <div class="mapa-wrapper">
+          <iframe
+            title="Mapa da UNA"
+            src="https://www.google.com/maps?q=Rua+Mongólia+16+Jardim+Mimás+São+Paulo&amp;z=18&amp;output=embed"
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Contato -->
+  <section id="contato">
+    <div class="container">
+      <div class="contato-header">
+        <div class="label" style="color:var(--pink)">Fale conosco</div>
+        <div class="contato-title-row">
+          <h2 class="contato-title">Contato</h2>
+          <p class="contato-sub">Quer apoiar, ser voluntário ou saber mais? Entre em contato.</p>
+        </div>
+      </div>
+
+      <div class="contato-links">
+
+        <a href="https://wa.me/5511997977643" target="_blank" rel="noreferrer" class="contato-link">
+          <div class="contato-link-left">
+            <span class="contato-link-type" style="color:#1a9e8c">WhatsApp</span>
+            <span class="contato-link-value">(11) 99797-7643</span>
+          </div>
+          <span class="contato-link-arrow" style="color:#1a9e8c">↗</span>
+        </a>
+
+        <a href="https://instagram.com/ong.una" target="_blank" rel="noreferrer" class="contato-link">
+          <div class="contato-link-left">
+            <span class="contato-link-type" style="color:#d63b74">Instagram</span>
+            <span class="contato-link-value">@ong.una</span>
+          </div>
+          <span class="contato-link-arrow" style="color:#d63b74">↗</span>
+        </a>
+
+        <a href="mailto:contato@ong-una.org" class="contato-link">
+          <div class="contato-link-left">
+            <span class="contato-link-type" style="color:#7c4fc4">E-mail</span>
+            <span class="contato-link-value">contato@ong-una.org</span>
+          </div>
+          <span class="contato-link-arrow" style="color:#7c4fc4">↗</span>
+        </a>
+
+        <a href="tel:+5511997977643" class="contato-link">
+          <div class="contato-link-left">
+            <span class="contato-link-type" style="color:#3a5fc4">Telefone</span>
+            <span class="contato-link-value">(11) 99797-7643</span>
+          </div>
+          <span class="contato-link-arrow" style="color:#3a5fc4">↗</span>
+        </a>
+
+      </div>
+
+      <div class="pix-block">
+        <div class="pix-label">Apoie via Pix</div>
+        <div class="pix-cnpj">45.980.713/0001-05</div>
+        <div class="pix-sub">Cada contribuição transforma uma vida</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="imagens/logo.png" alt="UNA — Uma Nova Atitude" />
+        <div>
+          <div class="footer-brand-name">ONG UNA — Uma Nova Atitude</div>
+          <div class="footer-brand-sub">CNPJ 45.980.713/0001-05 · Desde 2020</div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script>
+
+    /* Smooth scroll nav */
+    function smoothGo(e, id) {
+      e.preventDefault();
+      const el = document.getElementById(id);
+      if (!el) return;
+      closeMobileMenu();
+      el.scrollIntoView({ behavior: 'smooth' });
+    }
+
+    function toggleMenu() {
+      const header = document.getElementById('site-header');
+      const nav    = document.getElementById('mobile-nav');
+      const open   = nav.classList.toggle('open');
+      if (open) header.classList.add('menu-open');
+      else header.classList.remove('menu-open');
+    }
+    function closeMobileMenu() {
+      document.getElementById('mobile-nav').classList.remove('open');
+      document.getElementById('site-header').classList.remove('menu-open');
+    }
+
+    function toggleProjeto(btn) {
+      const item = btn.closest('.projeto-item');
+      const wasOpen = item.classList.contains('open');
+      document.querySelectorAll('.projeto-item.open').forEach(i => i.classList.remove('open'));
+      if (!wasOpen) item.classList.add('open');
+    }
+
+    let galeriaActive = 0;
+    const galeriaTotal = 8;
+
+    function galeriaClick(index) {
+      galeriaActive = index;
+      updateGaleria();
+      const card = document.querySelector(`.galeria-card[data-index="${index}"]`);
+      if (card) card.scrollIntoView({ behavior: 'smooth', block: 'nearest', inline: 'center' });
+    }
+
+    function galeriaScroll(dir) {
+      galeriaClick((galeriaActive + dir + galeriaTotal) % galeriaTotal);
+    }
+
+    function updateGaleria() {
+      document.querySelectorAll('.galeria-card').forEach((c, i) => {
+        c.classList.toggle('active', i === galeriaActive);
+      });
+      document.querySelectorAll('.galeria-dot').forEach((d, i) => {
+        d.classList.toggle('active', i === galeriaActive);
+      });
+    }
+
+    const sections = ['inicio','sobre','projetos','galeria','local','contato'];
+    const navLinks  = document.querySelectorAll('nav.desktop-nav a');
+
+    function onScroll() {
+      let current = 'inicio';
+      sections.forEach(id => {
+        const el = document.getElementById(id);
+        if (el && window.scrollY >= el.offsetTop - 120) current = id;
+      });
+      navLinks.forEach(a => {
+        const active = a.getAttribute('href') === '#' + current;
+        a.style.color = active ? 'var(--ink)' : '';
+      });
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+  </script>
+</body>
+</html>
